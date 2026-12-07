@@ -1,0 +1,30 @@
+{
+  "device": "Tesla T4, 15360 MiB",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.26.0",
+    "peft": "0.22.0",
+    "accelerate": "1.16.0"
+  },
+  "repo_commit": "ec79b60d5e442d9064e76cec607127ec54414fb9",
+  "cp3_command": "python steps/3_compare.py --adapter adapters/n21-lora --batch 4",
+  "cp3_results_restored": true,
+  "cp4_command": "python steps/4_export.py --adapter adapters/n21-lora --limit 30",
+  "gpu_layers": 99,
+  "llama_cuda_devices": "Available devices:\n  CUDA0: Tesla T4 (14912 MiB, 14807 MiB free)\n",
+  "cuda_library_path": "/content/lab21/.llama-bin/llama-b12977:/usr/local/lib/python3.13/dist-packages/nvidia/cusparse/lib:/usr/local/lib/python3.13/dist-packages/nvidia/cufft/lib:/usr/local/lib/python3.13/dist-packages/nvidia/curand/lib:/usr/local/lib/python3.13/dist-packages/nvidia/cusparselt/lib:/usr/local/lib/python3.13/dist-packages/nvidia/cuda_nvrtc/lib:/usr/local/lib/python3.13/dist-packages/nvidia/cusolver/lib:/usr/local/lib/python3.13/dist-packages/nvidia/nvshmem/lib:/usr/local/lib/python3.13/dist-packages/nvidia/cu13/lib:/usr/local/lib/python3.13/dist-packages/nvidia/cuda_runtime/lib:/usr/local/lib/python3.13/dist-packages/nvidia/nvjitlink/lib:/usr/local/lib/python3.13/dist-packages/nvidia/cuda_cupti/lib:/usr/local/lib/python3.13/dist-packages/nvidia/cublas/lib:/usr/local/lib/python3.13/dist-packages/nvidia/nccl/lib:/usr/local/lib/python3.13/dist-packages/nvidia/cudnn/lib:/usr/lib64-nvidia",
+  "gguf_sha256": {
+    "n21-Q4_K_M.gguf": "ddb9cf2e568358c61d01a84f85d82c5c805de5f8fc96265015ff5c70a2ab1843",
+    "n21-Q8_0.gguf": "17c3314bec4738b31e434d973bfa50f589e12abb22ae59a04d1eb6349550b360",
+    "n21-f16.gguf": "32254c1ef7364762b99272dc7cf4bafe55fe70e456067a85a2fb33ac0953f095"
+  },
+  "packages_scope": "CP4 runtime; CP3 results restored from the earlier T4 session",
+  "bonus_command": "python steps/4_export.py --adapter adapters/n21-lora --limit 30 --no-template-kwargs",
+  "gguf_sha256_after_bonus": {
+    "n21-Q4_K_M.gguf": "ddb9cf2e568358c61d01a84f85d82c5c805de5f8fc96265015ff5c70a2ab1843",
+    "n21-Q8_0.gguf": "17c3314bec4738b31e434d973bfa50f589e12abb22ae59a04d1eb6349550b360",
+    "n21-f16.gguf": "32254c1ef7364762b99272dc7cf4bafe55fe70e456067a85a2fb33ac0953f095"
+  },
+  "gguf_identical_after_bonus": true
+}

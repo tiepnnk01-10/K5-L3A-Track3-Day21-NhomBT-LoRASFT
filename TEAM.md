@@ -18,5 +18,5 @@ Tên nhóm: NhomBT · Lớp: L3A · Repo: K5-L3A-Track3-Day21-NhomBT-LoRASFT
 ## NguyenVoThaiBao-2A202603638
 
 - Checkpoint đã làm: CP3, CP4
-- Đã làm gì: [viết 2–3 câu]
+- Đã làm gì: Chạy CP3 live trên Colab T4, so sánh base zero/few với adapter trên cùng 60 task dev và kiểm tra regression SQL; đối chiếu pass^k với trial gốc. Merge adapter, export GGUF f16/Q8_0/Q4_K_M, chạy round-trip trên cùng 30 task và thử thêm `--no-template-kwargs`; viết REPORT §3–§5.
 - Đóng góp: 50%
