@@ -3,7 +3,7 @@
 Nhóm: Nguyễn Nghiêm Khánh Tiệp, Nguyễn Võ Thái Bảo · Máy: CP1 + smoke train trên CPU (Intel, 16 GB RAM); train đầy đủ trên Colab T4 (fp16); CP3–CP4: [điền máy chạy] · Adapter: live do nhóm train
 Đường: LogiX · Model: Qwen3-0.6B
 Repo: K5-L3A-Track3-Day21-NhomBT-LoRASFT · Thành viên và đóng góp: xem `TEAM.md`
-Link adapter / GGUF: [điền link HF hoặc Drive] · Công cụ AI đã dùng: Claude Code (Claude Opus 5.5)
+Link adapter: https://drive.google.com/file/d/1zSfib9r3tDbUMdw1Q_JX8iNWDvr8PcfB/view?usp=sharing (`n21-lora.zip`) · Link GGUF: [điền link HF hoặc Drive] · Công cụ AI đã dùng: Claude Code (Claude Opus 5.5)
 
 ## 1 · Mask audit
 Ở mode `decision` chỉ có khối `<tool_call>…</tool_call><|im_end|>` cuối cùng của mỗi dòng mang loss: 37 / 1194 token (3.1%) ở row mẫu A-0002, và 2.85% trên 32 dòng smoke. System prompt, câu người dùng, các tool-call trước đó và mọi `<tool_response>` đều bị loại. Tool result bị loại vì đó là dữ liệu thế giới trả về chứ không phải lời của model; train lên nó sẽ dạy model tự bịa observation. Prompt lúc inference là prefix của text train (script assert True).
