@@ -13,10 +13,10 @@ Tên nhóm: NhomBT · Lớp: L3A · Repo: K5-L3A-Track3-Day21-NhomBT-LoRASFT
 
 - Checkpoint đã làm: CP1, CP2
 - Đã làm gì: Chạy mask audit ở mode decision và everything, viết nhận xét trong `submission/mask_audit.md`. Chạy smoke train trên CPU để kiểm tra pipeline, rồi train LoRA đầy đủ (1040 dòng, 11.2 phút) trên Colab T4 bằng `notebooks/CP2_train_colab.ipynb`, upload adapter lên Drive. Viết REPORT §1, §2 và bàn giao adapter cho Bảo làm CP3–CP4.
-- Đóng góp: [số]%
+- Đóng góp: 50%
 
 ## NguyenVoThaiBao-2A202603638
 
 - Checkpoint đã làm: CP3, CP4
 - Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
+- Đóng góp: 50%
